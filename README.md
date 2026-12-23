@@ -1,5 +1,6 @@
 # **Carrier, Lane, and Cost-Loss Analysis**
-
+ [![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-brightgreen)](https://carrier-lane-cost-loss-duckdb-dsbrguharxkja3egmgpdd4.streamlit.app/)
+ 
 ---
 ## **Problem**
 
