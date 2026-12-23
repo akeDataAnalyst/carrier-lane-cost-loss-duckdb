@@ -74,4 +74,4 @@ streamlit run app.py
 * **Enforce mandatory `HUB_IN` scan gates:** Block invoice settlement or trigger automated exception alerts when scan completeness drops below SLA thresholds (currently `~96.01%`).
 
 ---
-## **Developed by Aklilu Abera**
+## **Developed by Aklilu Abera | Supply Chain Data Analyst**
