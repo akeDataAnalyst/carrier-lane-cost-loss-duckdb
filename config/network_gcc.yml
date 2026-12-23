@@ -1,0 +1,25 @@
+seed: 42
+shipments_target: 500000
+days: 90
+start_date: "2026-06-01"
+
+carriers:
+  - {id: "CAR-01", name: "GulfExpress", base_mult: 1.00, reliability: 0.94, scan_rate: 0.97}
+  - {id: "CAR-02", name: "EmiratesHaul", base_mult: 1.04, reliability: 0.92, scan_rate: 0.96}
+  - {id: "CAR-03", name: "DesertLine", base_mult: 1.12, reliability: 0.85, scan_rate: 0.93}
+  - {id: "CAR-04", name: "ArabianFreight", base_mult: 0.97, reliability: 0.91, scan_rate: 0.96}
+
+lanes:
+  - {id: "DXB-AUH-01", distance_km: 140, is_long_haul: false, sla_hours: 12, base_rate: 120, per_kg: 0.35, target_load: 0.84}
+  - {id: "DXB-SHJ-02", distance_km: 45,  is_long_haul: false, sla_hours: 8,  base_rate: 85,  per_kg: 0.25, target_load: 0.86}
+  - {id: "DXB-RUH-03", distance_km: 1015, is_long_haul: true, sla_hours: 48, base_rate: 540, per_kg: 0.95, target_load: 0.80}
+  - {id: "DXB-JED-04", distance_km: 1280, is_long_haul: true, sla_hours: 60, base_rate: 690, per_kg: 1.15, target_load: 0.52}
+  - {id: "DXB-DMM-05", distance_km: 625,  is_long_haul: true, sla_hours: 36, base_rate: 410, per_kg: 0.78, target_load: 0.79}
+
+seeded_faults:
+  bad_carrier_id: "CAR-03"
+  bad_carrier_lane_id: "DXB-RUH-03"
+  low_load_high_cost_lane_id: "DXB-JED-04"
+  missing_scan_rate: 0.04
+  weekend_days: [4, 5] # Friday, Saturday (dayofweek: Mon=0 .. Sun=6)
+  peak_window_days: [45, 65]
